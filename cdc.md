@@ -7,16 +7,25 @@ Ce cahier des charges décrit la partie infographie du projet.
 ## Modélisation géométrique
 élève : 
 ### Objectifs: 
-#### 1a. Générer un voxel space. Choisir la taille afin d'observer les performances. 
+#### 1a. Générer un voxel space. 
+* Permettre de choisir la taille du voxel space au démarrage afin d'observer les performances.
+* Utilisation d'objets ou de textures 3D pour la modélisation d'un voxel.
 #### 1b(exploratoire). utiliser DOTS pour améliorer les performances et utiliser un plus grand voxel space.
-#### 1b'. utiliser un Octree pour améliorer les performances et utiliser un plus grand voxel space. 
+#### 1b'(exploratoire). utiliser un Octree pour améliorer les performances et utiliser un plus grand voxel space. 
 
 ## Rendu graphique
 élève : 
 ### Objectifs : 
-* 1a. Effectuer le rendu graphique de l'application avec une texture pour la pièce non-usinée
+#### 2a. Effectuer le rendu graphique
+* Une texture pour les parties de la pièce non-usinée (texture mate).
+* Une texture pour les parties de la pièce usinée (texture brillante).
+#### 2b(exploratoire). Surface implicite
+* Marching cube
+#### 2b'(exploratoire). Effet d'usinage
 
 ## UI & animation
 élève :
 ### Objectifs : 
-*  
+#### 2a. UI & animation
+#### 2b. Gestion de projet
+#### 2c. State of Art (GIT - Unity collab)
