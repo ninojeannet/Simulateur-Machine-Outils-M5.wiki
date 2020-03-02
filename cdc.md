@@ -9,7 +9,7 @@ Ce cahier des charges décrit la partie infographie du projet.
 Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 
 ## Modélisation géométrique
-élève : 
+élève : Kevin Laipe
 ### Objectifs: 
 #### 1a. Générer un voxel space. 
 * Permettre de choisir la taille du voxel space au démarrage afin d'observer les performances.
@@ -18,7 +18,7 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 #### 1b'(exploratoire). utiliser un Octree pour améliorer les performances et utiliser un plus grand voxel space. 
 
 ## Rendu graphique
-élève : 
+élève : Nino Jeannet
 ### Objectifs : 
 #### 2a. Effectuer le rendu graphique
 * Une texture pour les parties de la pièce non-usinée (texture mate).
@@ -29,7 +29,7 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 * ajouter du bruit sur la pièce lorsque la fraise tourne.
 
 ## UI & animation
-élève :
+élève : Davide Faga
 ### Objectifs : 
 #### 2a. UI & animation
 #### 2b. Gestion de projet
