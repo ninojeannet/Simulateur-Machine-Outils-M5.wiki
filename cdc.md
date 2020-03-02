@@ -36,7 +36,5 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 * Donner une possibilité de paramétrer la grandeur du voxel.
 * Modélisation de la fraise.
 * Gestion de la scène pour intégrer les différents parties du programme.
-#### 2b (exploratoire). Gestion de projet
-
-#### 2b'. State of the Art (GIT - Unity collab)
+#### 2b (exploratoire). State of the Art (GIT - Unity collab)
 * expliquer les différences entre Unity collab et GIT, les avantages/inconvénients.
