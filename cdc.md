@@ -23,8 +23,8 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 #### 2a. Effectuer le rendu graphique
 * Une texture pour les parties de la pièce non-usinée (texture mate).
 * Une texture pour les parties de la pièce usinée (texture brillante).
-#### 2b(exploratoire). Surface implicite
-* Marching cube
+#### 2b(exploratoire). Surface implicite afin d'améliorer le rendu graphique
+* Utilisation de l'algorithme du Marching cube
 #### 2b'(exploratoire). Effet d'usinage
 * ajouter du bruit sur la pièce lorsque la fraise tourne.
 
