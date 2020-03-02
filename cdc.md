@@ -4,6 +4,8 @@ Ce projet est un projet d'infographie et d'IA.
 Ce projet est séparé en 3 mini projet individuel.
 Ce cahier des charges décrit la partie infographie du projet.
 
+Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
+
 ## Modélisation géométrique
 élève : 
 ### Objectifs: 
@@ -28,4 +30,4 @@ Ce cahier des charges décrit la partie infographie du projet.
 ### Objectifs : 
 #### 2a. UI & animation
 #### 2b. Gestion de projet
-#### 2c. State of Art (GIT - Unity collab)
+#### 2b'. State of Art (GIT - Unity collab)
