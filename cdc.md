@@ -26,6 +26,7 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 #### 2b(exploratoire). Surface implicite
 * Marching cube
 #### 2b'(exploratoire). Effet d'usinage
+* ajouter du bruit sur la pièce lorsque la fraise tourne.
 
 ## UI & animation
 élève :
