@@ -1,4 +1,5 @@
-# Cahier des charges
+# Simulateur-Machine-Outils-M5
+## Cahier des charges
 Davide Faga, Kevin Laipe & Nino Jeannet
 
 Cahier des charges du projet simulateur machine outils M5.
