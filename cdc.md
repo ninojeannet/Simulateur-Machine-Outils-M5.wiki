@@ -1,4 +1,4 @@
-# Simulateur-Machine-Outils-M5
+# Simulateur Machine-Outil M5
 ## Cahier des charges
 Davide Faga, Kevin Laipe & Nino Jeannet
 
