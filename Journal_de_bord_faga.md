@@ -1,3 +1,9 @@
+06.03.2020
+----------
+* Finalisation du cahier des charges avec mes deux camarades.
+* Création du projet avec lfs.
+* 
+
 02.03.2020
 ----------
 * Création du cahier des charges avec mes deux camarades.
