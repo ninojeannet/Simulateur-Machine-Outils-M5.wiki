@@ -47,4 +47,4 @@ Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel 
 Des tests de performances devront aussi être réalisés.
 
 ## Rendu avancé souhaité
-Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space optimisé afin d'améliorer les performances (octree/dots). Lorsque la fraise touche une partie d'un voxel, celle-ci est effacée (pas le voxel complet) en utilisant les surfaces implicites afin de montrer l'usinage de la pièce. La texture de la partie usinée ne sera pas la même que celle de base. De plus, un bruit d'usinage sur la texture est ajouté afin de simulé la rotation de la fraise.
+Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space optimisé afin d'améliorer les performances (octree/dots). Lorsque la fraise touche une partie d'un voxel, celle-ci est effacée (pas le voxel complet) en utilisant les surfaces implicites afin de montrer l'usinage de la pièce. La texture de la partie usinée ne sera pas la même que celle de base. De plus, un bruit d'usinage sur la texture est ajoutée afin de simulé la rotation de la fraise.
