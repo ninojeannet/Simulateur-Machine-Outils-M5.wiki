@@ -34,11 +34,11 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 ## UI & animation
 élève : Davide Faga
 ### Objectifs : 
-#### 2a. UI & animation, gestion du projet
+#### 3a. UI & animation, gestion du projet
 * Une fraiseuse avec une possibilité de la manipuler sur 3axes avec le clavier par exemple.
 * Une scène, qui contiendra l'ensemble du projet.
 * La partie UI, c'est-à-dire de proposer un menu avec des possibilités de settings (grandeur du voxel space).
-#### 2b'(exploratoire). State of the Art (GIT - Unity collab)
+#### 3b'(exploratoire). State of the Art (GIT - Unity collab)
 * Recherche sur Unity Collab, son fonctionnement.
 * Avantages/inconvénients entre GIT et Unity collab.
 
