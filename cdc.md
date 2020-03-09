@@ -43,7 +43,7 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 * Avantages/inconvénients entre GIT et Unity collab.
 
 ## Rendu minimum souhaité
-Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space. Lorsque la fraise touche un voxel, celui-ci disparaît et la texture des faces des voxels adjacents change afin de montrer les parties usinées.
+Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space. Lorsque la fraise touche un voxel, celui-ci disparaît et la texture des faces des voxels adjacents change afin de montrer les parties usinées. La fraise sera dirigeable avec les touches directionnelles.
 Des tests de performances devront aussi être réalisés.
 
 ## Rendu avancé 
