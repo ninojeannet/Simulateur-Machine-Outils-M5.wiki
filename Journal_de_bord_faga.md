@@ -1,8 +1,14 @@
+09.03.2020
+----------
+* Création de la fraise (millingCutter)
+* Mise en place d'un script de contrôle pour afin de piloter la fraise.
+* Mise en place d'un script de contrôle pour afin de piloter la caméra, principalement le zoom pour l'instant.
+* Mise en place d'un script afin de calculer les FPS, c'est dans l'optique d'avoir au moins une valeur sur lequel s'accrocher au départ pour l'optimisation. Là, avec un cube, un cylindre, une caméra, une lumière, je suis entre 110 et 130 FPS.
+
 06.03.2020
 ----------
 * Finalisation du cahier des charges avec mes deux camarades.
 * Création du projet avec lfs.
-* 
 
 02.03.2020
 ----------
