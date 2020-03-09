@@ -41,3 +41,10 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 #### 2b'(exploratoire). State of the Art (GIT - Unity collab)
 * Recherche sur Unity Collab, son fonctionnement.
 * Avantages/inconvénients entre GIT et Unity collab.
+
+## Rendu minimum souhaité
+Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space. Lorsque la fraise touche un voxel, celui-ci disparaît et la texture des faces des voxels adjacents change afin de montrer les parties usinées.
+Des tests de performances devront aussi être réalisés.
+
+## Rendu avancé 
+Une simulation d'usinage de pièce métallique. La pièce a usiner est un voxel space optimisé afin d'améliorer les performances (octree/dots). Lorsque la fraise touche une partie d'un voxel, celle-ci est effacée (pas le voxel complet) en utilisant les surfaces implicites afin de montrer l'usinage de la pièce. La texture de la partie usinée ne sera pas la même que celle de base avec aussi un ajout de bruit sur la texture lorsque la fraise tourne.
