@@ -6,7 +6,7 @@
 	* un rigide body sans physique
 	* ajout d'une petite texture pour faire une effet perceuse, pas jolie, mais l'idée y est.
 
-* Mise en place d'un script de contrôle pour afin de piloter la fraise avec WASD.
+* Mise en place d'un script de contrôle pour afin de piloter la fraise avec WASD et click droite/gauche pour axe Y. Il y a deux modes, le normal et le DrillMachineStyle qui est simplement l'axe Y qui est non plus gérer par la souris, mais par la bar d'espace.
 * Mise en place d'un script de contrôle pour afin de piloter la caméra, principalement le zoom pour l'instant.
 * Mise en place d'un script afin de calculer les FPS, c'est dans l'optique d'avoir au moins une valeur sur lequel s'accrocher au départ pour l'optimisation. Là, avec un cube, un cylindre, une caméra, une lumière, je suis entre 110 et 130 FPS.
 
