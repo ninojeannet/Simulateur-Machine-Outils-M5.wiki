@@ -42,6 +42,7 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 * Une fraiseuse avec une possibilité de la manipuler sur 3axes avec le clavier par exemple.
 * Une scène, qui contiendra l'ensemble du projet.
 * La partie UI, c'est-à-dire de proposer un menu avec des possibilités de settings (grandeur du voxel space).
+* Un mini-rapport ou un article de blog à rendre.
 #### 3b'(exploratoire). State of the Art (GIT - Unity collab)
 * Recherche sur Unity Collab, son fonctionnement.
 * Avantages/inconvénients entre GIT et Unity collab.
