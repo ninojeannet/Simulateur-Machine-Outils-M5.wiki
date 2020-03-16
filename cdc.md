@@ -7,6 +7,9 @@ Ce projet est un projet d'infographie et d'IA.
 Ce projet est séparé en 3 mini-projets individuels.
 Ce cahier des charges décrit la partie infographie du projet.
 
+Ce projet est un simulateur pour la machine micro5. C'est une machine qui sert à usiner de la matière.
+Le simulateur est composé d'une fraise qui vient usiner les voxels d'un voxel space. Les voxels usinés sont détruits pour former l'objet usiné.
+
 Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 
 ## Modélisation géométrique
@@ -14,7 +17,8 @@ Les objectifs 'a' sont des objectifs prioritaires, les 'b' secondaires.
 ### Objectifs: 
 #### 1a. Générer un voxel space. 
 * Permettre de choisir la taille du voxel space au démarrage afin d'observer les performances.
-* Utilisation d'objets ou de textures 3D pour la modélisation d'un voxel.
+* Utilisation d'objets pour la modélisation d'un voxel.
+* Le voxel space doit simuler la matière à usiner et l'approche naïve doit nous montrer les limites de cette technique et nous pousser vers l'utilisation de DOTS ou d'un Octree
 #### 1b(exploratoire). utiliser DOTS pour améliorer les performances et utiliser un plus grand voxel space.
 #### 1b'(exploratoire). utiliser un Octree pour améliorer les performances et utiliser un plus grand voxel space. 
 
