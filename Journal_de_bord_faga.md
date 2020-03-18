@@ -1,3 +1,11 @@
+18.03.2020
+----------
+* Merge davide1 to master.
+* Merge voxelSpace to master.
+* Modification du script CreateVoxelSpace pour que les cubes aient un BoxCollider avec isTrigger à true et Transform avec tag sur VoxcelTag. 
+* Création d'un tag DemoV1 pour facilité une presentation à nos responsables.
+* Réflexion sur l'Interface Utilisateur.
+
 09.03.2020
 ----------
 * Création de la fraise (millingCutter)
