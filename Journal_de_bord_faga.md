@@ -1,3 +1,17 @@
+05.04.2020
+----------
+L'objectif c'est de proposer une scène de menu au départ avant la scène avec le simulateur afin de paramétrer cette dernière avant le chargement des GO. Pour se faire:
+* Création d'une scène Menu avec 3 boutons START OPTION EXIT.
+	* Lorsqu'on click sur OPTION une autre menu->OPTION est affiché
+	* Un slider pour le cube size et un bouton BACK
+	* il y a un prefab bouton
+	* il y a un prefab couleur Framboise Écrasée
+	* il y a un prefab pour tout le menu
+
+* Création D'un GO avec juste un script SimulatorSettings. Il a pour objectif de garder les paramètres entrés par l'utilisateur avec un dontdestroyonload.
+ 
+/!\ j'utilise des TextMeshPro, à ajouter dans le projet /!\
+
 18.03.2020
 ----------
 * Merge davide1 to master.
