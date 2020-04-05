@@ -10,7 +10,7 @@ L'objectif c'est de proposer une scène de menu au départ avant la scène avec 
 
 * Création D'un GO avec juste un script SimulatorSettings. Il a pour objectif de garder les paramètres entrés par l'utilisateur avec un dontdestroyonload.
  
-/!\ j'utilise des TextMeshPro, à ajouter dans le projet /!\
+/!\ j'utilise des TextMeshPro, à ajouter dans le projet via assetStor /!\
 
 18.03.2020
 ----------
