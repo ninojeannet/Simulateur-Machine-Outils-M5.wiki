@@ -10,8 +10,6 @@
 ``` 
 batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found 
 ```
-
-	* ou encore 
 ```
 smudge filter lfs failed
 ```
