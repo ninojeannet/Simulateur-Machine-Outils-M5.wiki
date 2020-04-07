@@ -1,11 +1,15 @@
 07.04.2020
 ----------
-Continue le merge. Mais il y a toujours des erreurs notemment:
-``` batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found ```
+Continue le merge. Mais il y a toujours des erreurs notamment:
+``` 
+batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found 
+```
 ou encore 
-```smudge filter lfs failed```
+```
+smudge filter lfs failed
+```
 
-OUTPUT exacte:
+full OUTPUT :
 ```
 davidera.faga@INF16-FAGAD MINGW64 /c/dev/Infographie/Simulateur-Machine-Outils-M5 (davideMergeCLEAN)
 $ git checkout davide1
