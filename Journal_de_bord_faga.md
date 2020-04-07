@@ -1,11 +1,15 @@
 07.04.2020
 ----------
+Continue le merge. Mais il y a toujours des erreurs notemment:
+``` batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found ```
+
+
 
 
 06.04.2020
 ----------
 * Discussion avec Nino concernant sa partie. Comprendre dans les grandes lignes comment elle fonctionne.
-* Debut du merge entre la fraiseuse, le Gui, le MarchingCube.
+* Début du merge entre la fraiseuse, le Gui, le MarchingCube.
 	* Gros problème avec git pour merge, erreur incompréhensible lfs soupçonné.
 	* S’interroger sur une alternative de UnityCollab fortement ressentie.
 
