@@ -1,6 +1,12 @@
+08.04.2020
+----------
+
+
 07.04.2020
 ----------
-Continue le merge. Mais il y a toujours des erreurs notamment:
+* Merge de la fraiseuse, du MarchingCube, du GUI dans le même projet et dans la même scène. Mais n'interagissent pas encore entre eux.
+* Il y a eu du travail pour résoudre des erreurs de merge en amont
+	* Notamment
 ``` 
 batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found 
 ```
@@ -9,7 +15,7 @@ ou encore
 smudge filter lfs failed
 ```
 
-full OUTPUT :
+	* full OUTPUT :
 ```
 davidera.faga@INF16-FAGAD MINGW64 /c/dev/Infographie/Simulateur-Machine-Outils-M5 (davideMergeCLEAN)
 $ git checkout davide1
@@ -22,13 +28,12 @@ error: external filter 'git-lfs filter-process' failed
 fatal: Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png: smudge filter lfs failed
 ```
 
-Solution: 
+	* Solution: 
 ```
 git config --global credential.helper wincred
 ```
 ceci permet de remettre les credentials à 0 puis lors du changement de branche, va recréé les filtres (source https://github.com/git-lfs/git-lfs/issues/1485)
-
-
+ 
 06.04.2020
 ----------
 * Discussion avec Nino concernant sa partie. Comprendre dans les grandes lignes comment elle fonctionne.
