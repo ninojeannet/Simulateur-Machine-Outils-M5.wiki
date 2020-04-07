@@ -6,6 +6,17 @@ ou encore
 ```smudge filter lfs failed```
 
 
+```
+davidera.faga@INF16-FAGAD MINGW64 /c/dev/Infographie/Simulateur-Machine-Outils-M5 (davideMergeCLEAN)
+$ git checkout davide1
+Downloading Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png (17 KB)
+Error downloading object: Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png (0ad24a7): Smudge error: Error downloading Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png (0ad24a7e6d31ab509b8e6917fdcdbb679636d2933105de7a488b151ebb2b4fbe): batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Machine-Outils-M5.git/info/lfs not found.
+
+Errors logged to C:\dev\Infographie\Simulateur-Machine-Outils-M5\.git\lfs\objects\logs\20200407T200058.2083518.log
+Use `git lfs logs last` to view the log.
+error: external filter 'git-lfs filter-process' failed
+fatal: Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png: smudge filter lfs failed
+```
 
 06.04.2020
 ----------
