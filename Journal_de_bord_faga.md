@@ -5,7 +5,7 @@ Continue le merge. Mais il y a toujours des erreurs notemment:
 ou encore 
 ```smudge filter lfs failed```
 
-
+OUTPUT exacte:
 ```
 davidera.faga@INF16-FAGAD MINGW64 /c/dev/Infographie/Simulateur-Machine-Outils-M5 (davideMergeCLEAN)
 $ git checkout davide1
@@ -17,6 +17,13 @@ Use `git lfs logs last` to view the log.
 error: external filter 'git-lfs filter-process' failed
 fatal: Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png: smudge filter lfs failed
 ```
+
+Solution: 
+```
+git config --global credential.helper wincred
+```
+ceci permet de remettre les credentials à 0 puis lors du changement de branche, va recréé les filtres (source https://github.com/git-lfs/git-lfs/issues/1485)
+
 
 06.04.2020
 ----------
