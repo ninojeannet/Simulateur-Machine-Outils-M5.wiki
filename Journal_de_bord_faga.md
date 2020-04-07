@@ -27,7 +27,7 @@ error: external filter 'git-lfs filter-process' failed
 fatal: Labo3/Library/PackageCache/com.unity.test-framework@1.1.11/Documentation~/images/editmode-create-test-script.png: smudge filter lfs failed
 ```
 
-	* Solution: 
+* Solution: 
 ```
 git config --global credential.helper wincred
 ```
