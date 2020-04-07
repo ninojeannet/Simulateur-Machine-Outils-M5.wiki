@@ -14,7 +14,7 @@ batch response: Git credentials for https://github.com/ninojeannet/Simulateur-Ma
 smudge filter lfs failed
 ```
 
-	* full OUTPUT :
+* full OUTPUT
 ```
 davidera.faga@INF16-FAGAD MINGW64 /c/dev/Infographie/Simulateur-Machine-Outils-M5 (davideMergeCLEAN)
 $ git checkout davide1
