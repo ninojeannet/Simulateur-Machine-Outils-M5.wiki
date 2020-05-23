@@ -8,7 +8,7 @@ Pour simuler différent type de travaux comme, usiner une surface plane, faire u
 	* faiseuse à surface.
 	* fraise en T.
 	* fraise à rayon convexe.
-	*... et plein d'autre encore.
+	* ... et plein d'autre encore.
 
 20.05.2020
 ----------
