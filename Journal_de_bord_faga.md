@@ -13,9 +13,11 @@ Pour simuler différent type de travaux comme, usiner une surface plane, faire u
 20.05.2020
 ----------
 Peu productive à nouveau, j'ai passé pas mal de temps a comprendre le fonctionnement de la création du terrain et de sa mise à jour à chaque cycle pour sa réédition. En parallèle, je regarde des formations vidéos sur le fonctionnement d'une fraiseuse, ça peut paraitre ridicule, mais je souhaite donner 1-2 choix possible en type de fraiseuse. C'est pourquoi il me faut acquérir ce savoir. De plus, il faudra donc 1-2 algo pour le rendu de la forme de la fraise à l'usinage.
+
 19.05.2020
 ----------
 Main dans le cambouis, journée peu productive. J'ai pu refaire une branche avec celle de Nino comme départ. Il y a pas mal de soucis avec le merge car on a pas les mêmes hiérarchies de dossier. Mais j'ai réussi a mettre/merge la scène d'accueil dans cette nouvelle branche. 
+
 18.05.2020
 ----------
 Reprise du projet. Il y a eu une grande avancé dans le travail de Nino. C'est propre et épuré. Les principes sont les mêmes, mais il faut reprendre la fusion du projet à 0. Communication avec lui pour se remettre dans le bain. Il y a maintenant un tableau pour faire la création du terrain (abus de langage ce mot vient du projet d'origine) et non plus une image qui joue avec les niveaux de gris. 
