@@ -1,3 +1,18 @@
+27.05.2020
+----------
+J'ai fait une fraise à rayon convexe.
+Je fais remarquer ici dans mon JdB, qu'il faut toujours des scales paires et entier, ceci permet d'avoir un tracé sans un petit décalage sur les cotés. Ceci est du au fait que l'on travail en int sur des valeurs comprise entre [-x;x] et le 0 est le point central
+
+26.05.2020
+----------
+J'ai fait une fraise en T inversé. Là une question se pause, est ce que je peux faire un script unique pour toutes les fraises, ou dois-je en faire un spécial par gameobject spécifique de fraise. Pour l'instant j'en fait un par fraise spécifique.
+De plus, un autre point à gérer, la gestion des déformations au niveau du rang et de la vitesse pour apporter un confort pour la simulation, ceci pourrait enrichir le fait de simulé un matériau différent et valoriser la rotation de la fraise.
+Ce deux derniers points seraient bien dans le menu à mettre par défaut et de trouver un moyen ergonomique de le paramétrer.
+ 
+25.05.2020
+----------
+J'ai fait une fraise de base, dite par défaut et fait un prefab.
+
 23.05.2020
 ----------
 Il y a quelques options que je voudrai mettre en place dans le menu:
