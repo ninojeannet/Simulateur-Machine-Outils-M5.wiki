@@ -1,3 +1,10 @@
+28.05.2020
+----------
+J'ai essayé de modifier l'algo pour réussir obtenir un effet arrondi, mais c'est pas terrible.
+Il y a aussi un problème qui survient, si on souhaite construire une fraise avec un grand scale pour avoir un ratio plus petit sur le résultat visuel des parties rognées, on est obligé d'adapter les trois boucles imbriquées (coordonnées xyz) avec des bornes multipliées par les  coefficients des scales, ce qui détruit les performances.
+
+Je pense que mon perfectionnisme risque de me décourager et me ralentir, je m'oblige à que ce soit la dernière fois que je passe du temps là dessus. Il y a un chose qui me turlupine, c'est que si je fais une sphère j'aurai toujours un effet carré, vu que tout est triangle (n'est-elle pas belle cette phrase?). C'est un point que je dois accepté.
+
 27.05.2020
 ----------
 J'ai fait une fraise à rayon convexe.
