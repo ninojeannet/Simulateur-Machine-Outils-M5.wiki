@@ -1,7 +1,23 @@
+01.06.2020 au 04.06.2020
+------------------------
+Rendre cohérent mon GUI. 
+Mise en place d'un choix basique de fraise dans une liste déroulante, il suffira d'enrichir cette liste.
+Mise en place d'un choix pour la grandeur du cube et des chunks.
+
+
+Faire des essais comme jouer avec la grandeur du cube et des chunks. Par exemple chez moi entre un cube de 512 et chunk à 16, ma carte graphique ou mon OS ne supporte pas en fournissant un écran général noir sans possibilité de revenir à un état normal, je dois reboot la machine. Une valeurs plus grande que 32 pour les chunks ne fonctionne pas. 
+
+
+
+29.05.2020
+----------
+Trouver un moyen de garder les settings entre les deux scènes et pouvoir les manipuler à tout moment 
+-> PlayerPrefs, très facile d'utilisation.
+
 28.05.2020
 ----------
 J'ai essayé de modifier l'algo pour réussir obtenir un effet arrondi, mais c'est pas terrible.
-Il y a aussi un problème qui survient, si on souhaite construire une fraise avec un grand scale pour avoir un ratio plus petit sur le résultat visuel des parties rognées, on est obligé d'adapter les trois boucles imbriquées (coordonnées xyz) avec des bornes multipliées par les  coefficients des scales, ce qui détruit les performances.
+Il y a aussi un problème qui survient, si on souhaite construire une fraise avec un grand scale pour avoir un ratio plus petit sur le résultat visuel des parties rognées, on est obligé d'adapter les trois boucles imbriquées (coordonnées xyz) avec des bornes multipliées par les coefficients des scales, ce qui détruit les performances.
 
 Je pense que mon perfectionnisme risque de me décourager et me ralentir, je m'oblige à que ce soit la dernière fois que je passe du temps là dessus. Il y a un chose qui me turlupine, c'est que si je fais une sphère j'aurai toujours un effet carré, vu que tout est triangle (n'est-elle pas belle cette phrase?). C'est un point que je dois accepté.
 
