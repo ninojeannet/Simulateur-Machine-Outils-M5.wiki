@@ -1,3 +1,12 @@
+06.06.2020
+----------
+* scriptDrillChoice
+* scriptSimulatorSaveSettings
+	* handleDropDownList
+* scriptUpdateData
+* SimulationWorld
+	* Ajout de la lecture des settings
+
 01.06.2020 au 04.06.2020
 ------------------------
 Rendre cohérent mon GUI. 
